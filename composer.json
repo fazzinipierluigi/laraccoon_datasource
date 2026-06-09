@@ -1,0 +1,21 @@
+{
+    "name": "fazzinipierluigi/laraccoon_datasource",
+    "description": "A Laravel library that processes server-side requests from the Raccoon Tables JavaScript plugin and returns the expected response format",
+    "keywords": ["library", "raccoon", "raccoon-tables", "datagrid", "eloquent", "laravel", "datasource"],
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Fazzinipierluigi\\LaraccoonDatasource\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Pierluigi Fazzini",
+            "email": "fazzinipierluigi@gmail.com"
+        }
+    ],
+    "require": {
+        "laravel/framework": "^9.0|^10.0|^11.0|^12.0|^13.0"
+    }
+}
